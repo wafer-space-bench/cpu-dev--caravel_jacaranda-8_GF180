@@ -1,0 +1,26 @@
+source:
+  url: https://github.com/cpu-dev/caravel_jacaranda-8_GF180
+  original_url: null
+  kind: fork
+  why: GitHub fork of the upstream repository
+  licence: Apache-2.0
+  upstream_default_branch: main
+tapeouts:
+- org: google
+  run: gf180mcu-mpw0
+  slot: EB3D
+  project: Jacaranda-8 CPU
+  size: caravel-upw
+  kind: digital
+  commit: 2e9e98d66d
+  commit_source: designer commit from Efabless tapeout/logs/git.info
+  tag: google/gf180mcu-mpw0/EB3D
+  branch: tapeout/google/gf180mcu-mpw0/EB3D
+  page: https://wafer.space/google-gf180mcu-mpw0/
+generated: '2026-10-17T23:25:57Z'
+tooling: https://github.com/wafer-space/wafer.space-bench
+index: https://wafer-space-bench.github.io
+branches:
+- about
+- tapeout/google/gf180mcu-mpw0/EB3D
+- upstream/main
